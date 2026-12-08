@@ -3,3 +3,10 @@ overrides:
 minimumReleaseAge: 4320 # 3 days
 allowBuilds:
   libxmljs: true
+  better-sqlite3: false
+  core-js-pure: false
+  dtrace-provider: false
+  esbuild: false
+  protobufjs: false
+  re2: false
+  sharp: false

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>サイボウズのTech系ブログRSS</title>
+        <link>https://cybozu.github.io/tech-blog-rss-feed/</link>
+        <description>サイボウズのTech系ブログの更新をまとめたRSSフィード</description>
+        <lastBuildDate>Sat, 12 Dec 2026 13:02:05 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>cybozu/tech-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>サイボウズのTech系ブログRSS</title>
+            <url>https://cybozu.github.io/tech-blog-rss-feed/images/icon.png</url>
+            <link>https://cybozu.github.io/tech-blog-rss-feed/</link>
+        </image>
+        <copyright>cybozu/tech-blog-rss-feed</copyright>
+        <atom:link href="https://cybozu.github.io/tech-blog-rss-feed/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[OSS寄付リストの更新を半自動化しました | サイボウズ開発本部  Tech Media Platform]]></title>
+            <link>https://note.com/_tetrapod/n/n7d3016b201a3</link>
+            <guid>https://note.com/_tetrapod/n/n7d3016b201a3</guid>
+            <pubDate>Fri, 11 Dec 2026 05:28:04 GMT</pubDate>
+            <description><![CDATA[皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動]]></description>
+            <content:encoded><![CDATA[皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動化」をご紹介します。 Open Source Software | Cybozu Techtech.cybozu.io 続きをみる]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/WChFIWsqw0-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[人とAIが共に育てる コンテキスト ─ LLM Wiki のアプローチで E2E テストのナレッジ共有に取り組んでいます！ | サイボウズQA]]></title>
+            <link>https://note.com/cy_qa_ext/n/n2d05eaf40604</link>
+            <guid>https://note.com/cy_qa_ext/n/n2d05eaf40604</guid>
+            <pubDate>Fri, 11 Dec 2026 02:36:23 GMT</pubDate>
+            <description><![CDATA[こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSの]]></description>
+            <content:encoded><![CDATA[こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSのテストフレームワークをGitHub Actions 上で動かし、AIの力も借りつつほぼ内製で仕組みを作っています。たとえばテストコードの書き方は AI 向けの「スキル」（手順やルールをまとめた指示書）として作成し、GitHubのリポジトリに置いています。メンバーそれぞれがリポジトリを手元に持ってきて、自分の環境上で AI（Claude Code や Codex）に頼めば、おおむねルールに沿った形でテストができあがるという寸法です。続きをみる]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/f0aLBMciio-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.10号 | さぼてっく通信]]></title>
+            <link>https://note.com/cybozutech/n/n2f85b0057fa5</link>
+            <guid>https://note.com/cybozutech/n/n2f85b0057fa5</guid>
+            <pubDate>Thu, 10 Dec 2026 00:33:35 GMT</pubDate>
+            <description><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></description>
+            <content:encoded><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/viDTD4prOQ-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Điều phối AI agent (phần 1): đừng vội tin khi agent báo "xong rồi" | Cybozu Vietnam Tech Sharing]]></title>
+            <link>https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-1-dung-voi-tin-khi-agent-bao-xong-roi-e72ad/</link>
+            <guid>https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-1-dung-voi-tin-khi-agent-bao-xong-roi-e72ad/</guid>
+            <pubDate>Fri, 04 Dec 2026 17:42:00 GMT</pubDate>
+            <description><![CDATA[30 trên 56. Trong hơn một tháng qua, ở một project mình đang đảm nhận, đó là số task mà AI agent đã báo "em làm xong rồi", sau đó bị một…]]></description>
+            <content:encoded><![CDATA[30 trên 56. Trong hơn một tháng qua, ở một project mình đang đảm nhận, đó là số task mà AI agent đã báo "em làm xong rồi", sau đó bị một…]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/uN5AZzCPyU-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.03号 | さぼてっく通信]]></title>
+            <link>https://note.com/cybozutech/n/n5a7792dbb2af</link>
+            <guid>https://note.com/cybozutech/n/n5a7792dbb2af</guid>
+            <pubDate>Thu, 03 Dec 2026 01:44:04 GMT</pubDate>
+            <description><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></description>
+            <content:encoded><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/tSrgVFhHU7-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[私達は夏にアドカレを済ませました！「CYBOZU SUMMER BLOG FES '26」の顛末と運営の振り返り | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+            <link>https://blog.cybozu.io/entry/2026/12/01/180000</link>
+            <guid>https://blog.cybozu.io/entry/2026/12/01/180000</guid>
+            <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[こんにちは、フロントエンドエンジニアのおぐえもん（@oguemon_com）です。 今日から12月です！IT界隈では今年も各所でアドベントカレンダーが始まってますが、サイボウズはというと、夏のうちに済ませちゃいました！ サイボウズでは、アドベントカレンダーで大量の記事が投稿される12月を避けるように、ブログの連日投稿イベント「CYBOZU SUMMER BLOG FES '26」（通称ブログフェス]]></description>
+            <content:encoded><![CDATA[こんにちは、フロントエンドエンジニアのおぐえもん（@oguemon_com）です。 今日から12月です！IT界隈では今年も各所でアドベントカレンダーが始まってますが、サイボウズはというと、夏のうちに済ませちゃいました！ サイボウズでは、アドベントカレンダーで大量の記事が投稿される12月を避けるように、ブログの連日投稿イベント「CYBOZU SUMMER BLOG FES '26」（通称ブログフェス）を真夏に開催しています。7月6日（月）に開幕したブログフェスは、8月7日（金）までの約5週間の会期を終えて無事に幕を下ろしました。そして、結果として、21チーム・89名の当社社員の手で107本の記事…]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/6cTQoWRUtq-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Web 標準動向 2026年11月版 | サイボウズ フロントエンドのフィード]]></title>
+            <link>https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</link>
+            <guid>https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</guid>
+            <pubDate>Tue, 01 Dec 2026 03:00:05 GMT</pubDate>
+            <description><![CDATA[こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する]]></description>
+            <content:encoded><![CDATA[こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団...]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/9XLr-6oqAQ-450.jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[［State of JS の運営者に聞く］10 年続くサーベイは、AI 時代にどう変わるのか | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+            <link>https://blog.cybozu.io/entry/state-of-survey-interview</link>
+            <guid>https://blog.cybozu.io/entry/state-of-survey-interview</guid>
+            <pubDate>Mon, 30 Nov 2026 03:00:00 GMT</pubDate>
+            <description><![CDATA[State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。]]></description>
+            <content:encoded><![CDATA[State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/wrZKAKGPvO-450.jpeg"/>
+        </item>
+    </channel>
+</rss>

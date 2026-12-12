@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://cybozu.github.io/tech-blog-rss-feed/</id>
+    <title>サイボウズのTech系ブログRSS</title>
+    <updated>2026-12-12T13:02:05.744Z</updated>
+    <generator>cybozu/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://cybozu.github.io/tech-blog-rss-feed/"/>
+    <link rel="self" href="https://cybozu.github.io/tech-blog-rss-feed/feeds/atom.xml"/>
+    <subtitle>サイボウズのTech系ブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://cybozu.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://cybozu.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>cybozu/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[OSS寄付リストの更新を半自動化しました | サイボウズ開発本部  Tech Media Platform]]></title>
+        <id>https://note.com/_tetrapod/n/n7d3016b201a3</id>
+        <link href="https://note.com/_tetrapod/n/n7d3016b201a3"/>
+        <updated>2026-12-11T05:28:04.000Z</updated>
+        <summary type="html"><![CDATA[皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動]]></summary>
+        <content type="html"><![CDATA[皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動化」をご紹介します。 Open Source Software | Cybozu Techtech.cybozu.io 続きをみる]]></content>
+        <published>2026-12-11T05:28:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[人とAIが共に育てる コンテキスト ─ LLM Wiki のアプローチで E2E テストのナレッジ共有に取り組んでいます！ | サイボウズQA]]></title>
+        <id>https://note.com/cy_qa_ext/n/n2d05eaf40604</id>
+        <link href="https://note.com/cy_qa_ext/n/n2d05eaf40604"/>
+        <updated>2026-12-11T02:36:23.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSの]]></summary>
+        <content type="html"><![CDATA[こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSのテストフレームワークをGitHub Actions 上で動かし、AIの力も借りつつほぼ内製で仕組みを作っています。たとえばテストコードの書き方は AI 向けの「スキル」（手順やルールをまとめた指示書）として作成し、GitHubのリポジトリに置いています。メンバーそれぞれがリポジトリを手元に持ってきて、自分の環境上で AI（Claude Code や Codex）に頼めば、おおむねルールに沿った形でテストができあがるという寸法です。続きをみる]]></content>
+        <published>2026-12-11T02:36:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.10号 | さぼてっく通信]]></title>
+        <id>https://note.com/cybozutech/n/n2f85b0057fa5</id>
+        <link href="https://note.com/cybozutech/n/n2f85b0057fa5"/>
+        <updated>2026-12-10T00:33:35.000Z</updated>
+        <summary type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></summary>
+        <content type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content>
+        <published>2026-12-10T00:33:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Điều phối AI agent (phần 1): đừng vội tin khi agent báo "xong rồi" | Cybozu Vietnam Tech Sharing]]></title>
+        <id>https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-1-dung-voi-tin-khi-agent-bao-xong-roi-e72ad/</id>
+        <link href="https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-1-dung-voi-tin-khi-agent-bao-xong-roi-e72ad/"/>
+        <updated>2026-12-04T17:42:00.000Z</updated>
+        <summary type="html"><![CDATA[30 trên 56. Trong hơn một tháng qua, ở một project mình đang đảm nhận, đó là số task mà AI agent đã báo "em làm xong rồi", sau đó bị một…]]></summary>
+        <content type="html"><![CDATA[30 trên 56. Trong hơn một tháng qua, ở một project mình đang đảm nhận, đó là số task mà AI agent đã báo "em làm xong rồi", sau đó bị một…]]></content>
+        <published>2026-12-04T17:42:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.03号 | さぼてっく通信]]></title>
+        <id>https://note.com/cybozutech/n/n5a7792dbb2af</id>
+        <link href="https://note.com/cybozutech/n/n5a7792dbb2af"/>
+        <updated>2026-12-03T01:44:04.000Z</updated>
+        <summary type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></summary>
+        <content type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content>
+        <published>2026-12-03T01:44:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[私達は夏にアドカレを済ませました！「CYBOZU SUMMER BLOG FES '26」の顛末と運営の振り返り | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/2026/12/01/180000</id>
+        <link href="https://blog.cybozu.io/entry/2026/12/01/180000"/>
+        <updated>2026-12-01T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、フロントエンドエンジニアのおぐえもん（@oguemon_com）です。 今日から12月です！IT界隈では今年も各所でアドベントカレンダーが始まってますが、サイボウズはというと、夏のうちに済ませちゃいました！ サイボウズでは、アドベントカレンダーで大量の記事が投稿される12月を避けるように、ブログの連日投稿イベント「CYBOZU SUMMER BLOG FES '26」（通称ブログフェス]]></summary>
+        <content type="html"><![CDATA[こんにちは、フロントエンドエンジニアのおぐえもん（@oguemon_com）です。 今日から12月です！IT界隈では今年も各所でアドベントカレンダーが始まってますが、サイボウズはというと、夏のうちに済ませちゃいました！ サイボウズでは、アドベントカレンダーで大量の記事が投稿される12月を避けるように、ブログの連日投稿イベント「CYBOZU SUMMER BLOG FES '26」（通称ブログフェス）を真夏に開催しています。7月6日（月）に開幕したブログフェスは、8月7日（金）までの約5週間の会期を終えて無事に幕を下ろしました。そして、結果として、21チーム・89名の当社社員の手で107本の記事…]]></content>
+        <published>2026-12-01T09:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web 標準動向 2026年11月版 | サイボウズ フロントエンドのフィード]]></title>
+        <id>https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611</id>
+        <link href="https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611"/>
+        <updated>2026-12-01T03:00:05.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する]]></summary>
+        <content type="html"><![CDATA[こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団...]]></content>
+        <author>
+            <name>saku</name>
+        </author>
+        <published>2026-12-01T03:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[［State of JS の運営者に聞く］10 年続くサーベイは、AI 時代にどう変わるのか | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/state-of-survey-interview</id>
+        <link href="https://blog.cybozu.io/entry/state-of-survey-interview"/>
+        <updated>2026-11-30T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。]]></summary>
+        <content type="html"><![CDATA[State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。]]></content>
+        <published>2026-11-30T03:00:00.000Z</published>
+    </entry>
+</feed>

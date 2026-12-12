@@ -1,0 +1,197 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "サイボウズのTech系ブログRSS",
+    "home_page_url": "https://cybozu.github.io/tech-blog-rss-feed/",
+    "feed_url": "https://cybozu.github.io/tech-blog-rss-feed/feeds/feed.json",
+    "description": "サイボウズのTech系ブログの更新をまとめたRSSフィード",
+    "icon": "https://cybozu.github.io/tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://note.com/_tetrapod/n/n7d3016b201a3",
+            "content_html": "皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動化」をご紹介します。 Open Source Software | Cybozu Techtech.cybozu.io 続きをみる",
+            "url": "https://note.com/_tetrapod/n/n7d3016b201a3",
+            "title": "OSS寄付リストの更新を半自動化しました | サイボウズ開発本部  Tech Media Platform",
+            "summary": "皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/WChFIWsqw0-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-11T05:28:04.000Z",
+            "date_published": "2026-12-11T05:28:04.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "OSS寄付リストの更新を半自動化しました",
+                "blogTitle": "サイボウズ開発本部  Tech Media Platform",
+                "blogLink": "https://note.com/cybozutech/m/m459547f65fe8",
+                "blogLinkMd5Hash": "e5c9fcd1f59f2109f605cf853f635f7c",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/WChFIWsqw0-450.jpeg"
+            }
+        },
+        {
+            "id": "https://note.com/cy_qa_ext/n/n2d05eaf40604",
+            "content_html": "こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSのテストフレームワークをGitHub Actions 上で動かし、AIの力も借りつつほぼ内製で仕組みを作っています。たとえばテストコードの書き方は AI 向けの「スキル」（手順やルールをまとめた指示書）として作成し、GitHubのリポジトリに置いています。メンバーそれぞれがリポジトリを手元に持ってきて、自分の環境上で AI（Claude Code や Codex）に頼めば、おおむねルールに沿った形でテストができあがるという寸法です。続きをみる",
+            "url": "https://note.com/cy_qa_ext/n/n2d05eaf40604",
+            "title": "人とAIが共に育てる コンテキスト ─ LLM Wiki のアプローチで E2E テストのナレッジ共有に取り組んでいます！ | サイボウズQA",
+            "summary": "こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSの",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/f0aLBMciio-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-11T02:36:23.000Z",
+            "date_published": "2026-12-11T02:36:23.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "人とAIが共に育てる コンテキスト ─ LLM Wiki のアプローチで E2E テストのナレッジ共有に取り組んでいます！",
+                "blogTitle": "サイボウズQA",
+                "blogLink": "https://note.com/cy_qa_ext",
+                "blogLinkMd5Hash": "4e4250dff1ccdca72f4ffde7c08b279e",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/f0aLBMciio-450.jpeg"
+            }
+        },
+        {
+            "id": "https://note.com/cybozutech/n/n2f85b0057fa5",
+            "content_html": "皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる",
+            "url": "https://note.com/cybozutech/n/n2f85b0057fa5",
+            "title": "今週のCybozuのエンジニアの登壇・イベント情報 2026.12.10号 | さぼてっく通信",
+            "summary": "皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/viDTD4prOQ-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-10T00:33:35.000Z",
+            "date_published": "2026-12-10T00:33:35.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "今週のCybozuのエンジニアの登壇・イベント情報 2026.12.10号",
+                "blogTitle": "さぼてっく通信",
+                "blogLink": "https://note.com/cybozutech/m/mb7d0081e1358",
+                "blogLinkMd5Hash": "18f73f213dc06ac791a0afcc68da89b3",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/viDTD4prOQ-450.jpeg"
+            }
+        },
+        {
+            "id": "https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-1-dung-voi-tin-khi-agent-bao-xong-roi-e72ad/",
+            "content_html": "30 trên 56. Trong hơn một tháng qua, ở một project mình đang đảm nhận, đó là số task mà AI agent đã báo \"em làm xong rồi\", sau đó bị một…",
+            "url": "https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-1-dung-voi-tin-khi-agent-bao-xong-roi-e72ad/",
+            "title": "Điều phối AI agent (phần 1): đừng vội tin khi agent báo \"xong rồi\" | Cybozu Vietnam Tech Sharing",
+            "summary": "30 trên 56. Trong hơn một tháng qua, ở một project mình đang đảm nhận, đó là số task mà AI agent đã báo \"em làm xong rồi\", sau đó bị một…",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/uN5AZzCPyU-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-04T17:42:00.000Z",
+            "date_published": "2026-12-04T17:42:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Điều phối AI agent (phần 1): đừng vội tin khi agent báo \"xong rồi\"",
+                "blogTitle": "Cybozu Vietnam Tech Sharing",
+                "blogLink": "https://tech.cybozu.vn",
+                "blogLinkMd5Hash": "7d80e762f11ddb615555c7f5fc22a9cf",
+                "favicon": "https://tech.cybozu.vn/favicon-32x32.png?v=29c0250cf52c3e3e51526ae731a5696f",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/uN5AZzCPyU-450.jpeg"
+            }
+        },
+        {
+            "id": "https://note.com/cybozutech/n/n5a7792dbb2af",
+            "content_html": "皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる",
+            "url": "https://note.com/cybozutech/n/n5a7792dbb2af",
+            "title": "今週のCybozuのエンジニアの登壇・イベント情報 2026.12.03号 | さぼてっく通信",
+            "summary": "皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/tSrgVFhHU7-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-03T01:44:04.000Z",
+            "date_published": "2026-12-03T01:44:04.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "今週のCybozuのエンジニアの登壇・イベント情報 2026.12.03号",
+                "blogTitle": "さぼてっく通信",
+                "blogLink": "https://note.com/cybozutech/m/mb7d0081e1358",
+                "blogLinkMd5Hash": "18f73f213dc06ac791a0afcc68da89b3",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/tSrgVFhHU7-450.jpeg"
+            }
+        },
+        {
+            "id": "https://blog.cybozu.io/entry/2026/12/01/180000",
+            "content_html": "こんにちは、フロントエンドエンジニアのおぐえもん（@oguemon_com）です。 今日から12月です！IT界隈では今年も各所でアドベントカレンダーが始まってますが、サイボウズはというと、夏のうちに済ませちゃいました！ サイボウズでは、アドベントカレンダーで大量の記事が投稿される12月を避けるように、ブログの連日投稿イベント「CYBOZU SUMMER BLOG FES '26」（通称ブログフェス）を真夏に開催しています。7月6日（月）に開幕したブログフェスは、8月7日（金）までの約5週間の会期を終えて無事に幕を下ろしました。そして、結果として、21チーム・89名の当社社員の手で107本の記事…",
+            "url": "https://blog.cybozu.io/entry/2026/12/01/180000",
+            "title": "私達は夏にアドカレを済ませました！「CYBOZU SUMMER BLOG FES '26」の顛末と運営の振り返り | Cybozu Inside Out | サイボウズエンジニアのブログ",
+            "summary": "こんにちは、フロントエンドエンジニアのおぐえもん（@oguemon_com）です。 今日から12月です！IT界隈では今年も各所でアドベントカレンダーが始まってますが、サイボウズはというと、夏のうちに済ませちゃいました！ サイボウズでは、アドベントカレンダーで大量の記事が投稿される12月を避けるように、ブログの連日投稿イベント「CYBOZU SUMMER BLOG FES '26」（通称ブログフェス",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/6cTQoWRUtq-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-01T09:00:00.000Z",
+            "date_published": "2026-12-01T09:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "私達は夏にアドカレを済ませました！「CYBOZU SUMMER BLOG FES '26」の顛末と運営の振り返り",
+                "blogTitle": "Cybozu Inside Out | サイボウズエンジニアのブログ",
+                "blogLink": "https://blog.cybozu.io/",
+                "blogLinkMd5Hash": "334895ad2f27bf31195a54902c472405",
+                "favicon": "https://blog.cybozu.io/icon/favicon",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/6cTQoWRUtq-450.jpeg"
+            }
+        },
+        {
+            "id": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
+            "content_html": "こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団...",
+            "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
+            "title": "Web 標準動向 2026年11月版 | サイボウズ フロントエンドのフィード",
+            "summary": "こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/9XLr-6oqAQ-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-01T03:00:05.000Z",
+            "date_published": "2026-12-01T03:00:05.000Z",
+            "author": {
+                "name": "saku"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Web 標準動向 2026年11月版",
+                "blogTitle": "サイボウズ フロントエンドのフィード",
+                "blogLink": "https://zenn.dev/p/cybozu_frontend",
+                "blogLinkMd5Hash": "20eabaedb6793c491d88126dd31015a9",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/9XLr-6oqAQ-450.jpeg"
+            }
+        },
+        {
+            "id": "https://blog.cybozu.io/entry/state-of-survey-interview",
+            "content_html": "State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。",
+            "url": "https://blog.cybozu.io/entry/state-of-survey-interview",
+            "title": "［State of JS の運営者に聞く］10 年続くサーベイは、AI 時代にどう変わるのか | Cybozu Inside Out | サイボウズエンジニアのブログ",
+            "summary": "State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/wrZKAKGPvO-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-11-30T03:00:00.000Z",
+            "date_published": "2026-11-30T03:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 2,
+                "originalTitle": "［State of JS の運営者に聞く］10 年続くサーベイは、AI 時代にどう変わるのか",
+                "blogTitle": "Cybozu Inside Out | サイボウズエンジニアのブログ",
+                "blogLink": "https://blog.cybozu.io/",
+                "blogLinkMd5Hash": "334895ad2f27bf31195a54902c472405",
+                "favicon": "https://blog.cybozu.io/icon/favicon",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/wrZKAKGPvO-450.jpeg"
+            }
+        }
+    ]
+}

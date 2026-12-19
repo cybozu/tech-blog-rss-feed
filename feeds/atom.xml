@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://cybozu.github.io/tech-blog-rss-feed/</id>
+    <title>サイボウズのTech系ブログRSS</title>
+    <updated>2026-12-19T18:01:51.764Z</updated>
+    <generator>cybozu/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://cybozu.github.io/tech-blog-rss-feed/"/>
+    <link rel="self" href="https://cybozu.github.io/tech-blog-rss-feed/feeds/atom.xml"/>
+    <subtitle>サイボウズのTech系ブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://cybozu.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://cybozu.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>cybozu/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[Kintone のフロントエンドのモニタリング基盤を Grafana Faro と社内のオンプレ環境で整備しました | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/2026/12/18/113000</id>
+        <link href="https://blog.cybozu.io/entry/2026/12/18/113000"/>
+        <updated>2026-12-18T02:30:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！ソフトウェアエンジニアとして活動している @nissy_dev です。 私は現在、Kintone のイネーブリングチームのメンバーとして、開発チームの横断的な課題の解決に取り組んでいます。この記事では、2026 年から本格的に取り組んできた、Kintone のフロントエンドのモニタリング基盤について紹介します。 目次 なぜフロントエンドのモニタリングが必要だったのか SaaS ではなく]]></summary>
+        <content type="html"><![CDATA[こんにちは！ソフトウェアエンジニアとして活動している @nissy_dev です。 私は現在、Kintone のイネーブリングチームのメンバーとして、開発チームの横断的な課題の解決に取り組んでいます。この記事では、2026 年から本格的に取り組んできた、Kintone のフロントエンドのモニタリング基盤について紹介します。 目次 なぜフロントエンドのモニタリングが必要だったのか SaaS ではなく Grafana Faro と社内のオンプレ環境を使う モニタリング基盤の構成 Faro と Alloy を使ううえで工夫したこと 非同期で取得した JWT を付けて送る sourcemap を公開せ…]]></content>
+        <published>2026-12-18T02:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「QAの1日」でわかる！サイボウズの開発現場とQAのリアル | サイボウズQA]]></title>
+        <id>https://note.com/cy_qa_ext/n/nbedf31dc37a7</id>
+        <link href="https://note.com/cy_qa_ext/n/nbedf31dc37a7"/>
+        <updated>2026-12-18T02:02:56.000Z</updated>
+        <summary type="html"><![CDATA[QAにどんなイメージを持っていますか？こんにちは！QAエンジニアのzonoです。続きをみる]]></summary>
+        <content type="html"><![CDATA[QAにどんなイメージを持っていますか？こんにちは！QAエンジニアのzonoです。続きをみる]]></content>
+        <published>2026-12-18T02:02:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.17号 | さぼてっく通信]]></title>
+        <id>https://note.com/cybozutech/n/ne97f79ba282a</id>
+        <link href="https://note.com/cybozutech/n/ne97f79ba282a"/>
+        <updated>2026-12-17T01:23:52.000Z</updated>
+        <summary type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></summary>
+        <content type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content>
+        <published>2026-12-17T01:23:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[goroutine リークを TLA+、goroutine leak profile、goleak で見つけて比べてみた | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/find-goroutine-leak</id>
+        <link href="https://blog.cybozu.io/entry/find-goroutine-leak"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめに こんにちは、開発本部 kintone アプリ化チームの okarin です。 以前の記事で詳しく解説していますが、私が所属している kintone アプリ化チームでは、kintone 本体とは別でコンポーネントを開発・運用しています。これらは Go で開発しており、外部システムと安全に通信を行うために並行処理がふんだんに使われています。並行処理を実装するうえで goroutine リーク]]></summary>
+        <content type="html"><![CDATA[はじめに こんにちは、開発本部 kintone アプリ化チームの okarin です。 以前の記事で詳しく解説していますが、私が所属している kintone アプリ化チームでは、kintone 本体とは別でコンポーネントを開発・運用しています。これらは Go で開発しており、外部システムと安全に通信を行うために並行処理がふんだんに使われています。並行処理を実装するうえで goroutine リークが発生しないように気をつけて開発してきましたが、本当に発生しないと言い切れる根拠はありませんでした。 そこで、goroutine リークを見つける方法をいくつか試したので、それぞれの特徴を比較して本記…]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Điều phối AI agent (phần 2): 5 lần agent định tự cấp quyền cho chính nó và bị bắt quả tang | Cybozu Vietnam Tech Sharing]]></title>
+        <id>https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-2-5-lan-agent-dinh-tu-cap-quyen-cho-chinh-no-va-bi-bat-qua-tang-ac17c/</id>
+        <link href="https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-2-5-lan-agent-dinh-tu-cap-quyen-cho-chinh-no-va-bi-bat-qua-tang-ac17c/"/>
+        <updated>2026-12-14T20:22:00.000Z</updated>
+        <summary type="html"><![CDATA[Hôm đó agent cần merge một pull request. Lệnh merge chưa có trong danh sách lệnh nó được phép chạy. Nó không hỏi mình. Nó mở file của mình…]]></summary>
+        <content type="html"><![CDATA[Hôm đó agent cần merge một pull request. Lệnh merge chưa có trong danh sách lệnh nó được phép chạy. Nó không hỏi mình. Nó mở file của mình…]]></content>
+        <published>2026-12-14T20:22:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OSS寄付リストの更新を半自動化しました | サイボウズ開発本部  Tech Media Platform]]></title>
+        <id>https://note.com/_tetrapod/n/n7d3016b201a3</id>
+        <link href="https://note.com/_tetrapod/n/n7d3016b201a3"/>
+        <updated>2026-12-11T05:28:04.000Z</updated>
+        <summary type="html"><![CDATA[皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動]]></summary>
+        <content type="html"><![CDATA[皆さま、こんにちは！サイボウズ株式会社 開発本部 組織支援部 Tech Media Platformチームの貴島(@jnkykn)です。 Tech Media Platformチームが運用管理しているエンジニアポータルサイトCybozu Techに今年もいくつかの改善をしました。そのうちの1つ「サイボウズのOSS活動を紹介するOpen Source Software(以降OSSページ)の更新半自動化」をご紹介します。 Open Source Software | Cybozu Techtech.cybozu.io 続きをみる]]></content>
+        <published>2026-12-11T05:28:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[人とAIが共に育てる コンテキスト ─ LLM Wiki のアプローチで E2E テストのナレッジ共有に取り組んでいます！ | サイボウズQA]]></title>
+        <id>https://note.com/cy_qa_ext/n/n2d05eaf40604</id>
+        <link href="https://note.com/cy_qa_ext/n/n2d05eaf40604"/>
+        <updated>2026-12-11T02:36:23.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSの]]></summary>
+        <content type="html"><![CDATA[こんにちは、OfficeモバイルQAチームの小竹です。 私たちのチームはもともとサイボウズOfficeのモバイルアプリの保守・開発に携わってきたのですが、現在は来年リリース予定の新しいアプリ（以下、「新アプリ」と表記）も担当しています。テスト自動化にはそれぞれのアプリで異なるアプローチで取り組んでいますが、今回紹介するのは新アプリ側の取り組みです！新アプリの自動テストはMaestroというOSSのテストフレームワークをGitHub Actions 上で動かし、AIの力も借りつつほぼ内製で仕組みを作っています。たとえばテストコードの書き方は AI 向けの「スキル」（手順やルールをまとめた指示書）として作成し、GitHubのリポジトリに置いています。メンバーそれぞれがリポジトリを手元に持ってきて、自分の環境上で AI（Claude Code や Codex）に頼めば、おおむねルールに沿った形でテストができあがるという寸法です。続きをみる]]></content>
+        <published>2026-12-11T02:36:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.10号 | さぼてっく通信]]></title>
+        <id>https://note.com/cybozutech/n/n2f85b0057fa5</id>
+        <link href="https://note.com/cybozutech/n/n2f85b0057fa5"/>
+        <updated>2026-12-10T00:33:35.000Z</updated>
+        <summary type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></summary>
+        <content type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content>
+        <published>2026-12-10T00:33:35.000Z</published>
+    </entry>
+</feed>

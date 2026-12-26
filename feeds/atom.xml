@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://cybozu.github.io/tech-blog-rss-feed/</id>
+    <title>サイボウズのTech系ブログRSS</title>
+    <updated>2026-12-26T22:01:25.891Z</updated>
+    <generator>cybozu/tech-blog-rss-feed</generator>
+    <link rel="alternate" href="https://cybozu.github.io/tech-blog-rss-feed/"/>
+    <link rel="self" href="https://cybozu.github.io/tech-blog-rss-feed/feeds/atom.xml"/>
+    <subtitle>サイボウズのTech系ブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://cybozu.github.io/tech-blog-rss-feed/images/icon.png</logo>
+    <icon>https://cybozu.github.io/tech-blog-rss-feed/images/favicon.ico</icon>
+    <rights>cybozu/tech-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.24号 | さぼてっく通信]]></title>
+        <id>https://note.com/cybozutech/n/n08a519f99036</id>
+        <link href="https://note.com/cybozutech/n/n08a519f99036"/>
+        <updated>2026-12-24T05:31:21.000Z</updated>
+        <summary type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></summary>
+        <content type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content>
+        <published>2026-12-24T05:31:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[サイボウズ サマーインターン2026 QA(品質保証)コース 開催レポート ＆ 冬インターン開催のお知らせ | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/2026/12/24/090000</id>
+        <link href="https://blog.cybozu.io/entry/2026/12/24/090000"/>
+        <updated>2026-12-24T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、QAエンジニアインターン運営チームの早川 (yoCkawa0) です。 先日、サイボウズのサマーインターンシップ2026が全日程終了しました。参加してくださった学生の皆さん、ありがとうございました。 この記事では、サマーインターン2026 QA(品質保証)コースの開催レポートとして各コンテンツの内容や当日の様子、参加者の感想をお届けします。 また、記事の最後には冬インターンシップの開催]]></summary>
+        <content type="html"><![CDATA[こんにちは、QAエンジニアインターン運営チームの早川 (yoCkawa0) です。 先日、サイボウズのサマーインターンシップ2026が全日程終了しました。参加してくださった学生の皆さん、ありがとうございました。 この記事では、サマーインターン2026 QA(品質保証)コースの開催レポートとして各コンテンツの内容や当日の様子、参加者の感想をお届けします。 また、記事の最後には冬インターンシップの開催情報も掲載しています。まだ選考に入っていない学生の皆さんにぜひ知っていただければと思いますので、最後までご覧ください。 今年のインターンについて 当日のコンテンツ紹介 会社説明 品質保証について (メ…]]></content>
+        <published>2026-12-24T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web 標準動向 2026年12月版 | サイボウズ フロントエンドのフィード]]></title>
+        <id>https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612</id>
+        <link href="https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612"/>
+        <updated>2026-12-22T03:16:03.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！ サイボウズ株式会社 フロントエンドエンジニアの Saji (@sajikix) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する]]></summary>
+        <content type="html"><![CDATA[こんにちは！ サイボウズ株式会社 フロントエンドエンジニアの Saji (@sajikix) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団...]]></content>
+        <author>
+            <name>Saji</name>
+        </author>
+        <published>2026-12-22T03:16:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1Passwordのセキュリティインシデント分析レポートなど: Cybozu PSIRT Monthly（2026年12月号） | サイボウズ PSIRTのフィード]]></title>
+        <id>https://zenn.dev/cybozu_psirt/articles/2c071d7d7b8cc4</id>
+        <link href="https://zenn.dev/cybozu_psirt/articles/2c071d7d7b8cc4"/>
+        <updated>2026-12-21T08:51:26.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。PSIRTの田口です。 PSIRTでは、各メンバーが気になったセキュリティに関する記事や話題を随時、社内のスレッドに投稿しています。本記事では、2026年12月にスレッド内で共有された記事や話題を紹介します。 はてなブログの外部URLを取得する機能（ブログカードなど）の不備を悪用され、内部のサーバーから読み取られたセッション情報によるなりすましや、検索用データベースからの下書き記事の読]]></summary>
+        <content type="html"><![CDATA[こんにちは。PSIRTの田口です。 PSIRTでは、各メンバーが気になったセキュリティに関する記事や話題を随時、社内のスレッドに投稿しています。本記事では、2026年12月にスレッド内で共有された記事や話題を紹介します。 はてなブログの外部URLを取得する機能（ブログカードなど）の不備を悪用され、内部のサーバーから読み取られたセッション情報によるなりすましや、検索用データベースからの下書き記事の読み出しなどが起きた事案をまとめた記事です。 SSRFそのものに加えて、内部からなら認証なしで見られるページ、URLに含まれる形で送られていたセッション情報、検索用データベースへの接続制限の不足と...]]></content>
+        <author>
+            <name>ibuki taguchi</name>
+        </author>
+        <published>2026-12-21T08:51:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kintone のフロントエンドのモニタリング基盤を Grafana Faro と社内のオンプレ環境で整備しました | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/2026/12/18/113000</id>
+        <link href="https://blog.cybozu.io/entry/2026/12/18/113000"/>
+        <updated>2026-12-18T02:30:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！ソフトウェアエンジニアとして活動している @nissy_dev です。 私は現在、Kintone のイネーブリングチームのメンバーとして、開発チームの横断的な課題の解決に取り組んでいます。この記事では、2026 年から本格的に取り組んできた、Kintone のフロントエンドのモニタリング基盤について紹介します。 目次 なぜフロントエンドのモニタリングが必要だったのか SaaS ではなく]]></summary>
+        <content type="html"><![CDATA[こんにちは！ソフトウェアエンジニアとして活動している @nissy_dev です。 私は現在、Kintone のイネーブリングチームのメンバーとして、開発チームの横断的な課題の解決に取り組んでいます。この記事では、2026 年から本格的に取り組んできた、Kintone のフロントエンドのモニタリング基盤について紹介します。 目次 なぜフロントエンドのモニタリングが必要だったのか SaaS ではなく Grafana Faro と社内のオンプレ環境を使う モニタリング基盤の構成 Faro と Alloy を使ううえで工夫したこと 非同期で取得した JWT を付けて送る sourcemap を公開せ…]]></content>
+        <published>2026-12-18T02:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「QAの1日」でわかる！サイボウズの開発現場とQAのリアル | サイボウズQA]]></title>
+        <id>https://note.com/cy_qa_ext/n/nbedf31dc37a7</id>
+        <link href="https://note.com/cy_qa_ext/n/nbedf31dc37a7"/>
+        <updated>2026-12-18T02:02:56.000Z</updated>
+        <summary type="html"><![CDATA[QAにどんなイメージを持っていますか？こんにちは！QAエンジニアのzonoです。続きをみる]]></summary>
+        <content type="html"><![CDATA[QAにどんなイメージを持っていますか？こんにちは！QAエンジニアのzonoです。続きをみる]]></content>
+        <published>2026-12-18T02:02:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今週のCybozuのエンジニアの登壇・イベント情報 2026.12.17号 | さぼてっく通信]]></title>
+        <id>https://note.com/cybozutech/n/ne97f79ba282a</id>
+        <link href="https://note.com/cybozutech/n/ne97f79ba282a"/>
+        <updated>2026-12-17T01:23:52.000Z</updated>
+        <summary type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></summary>
+        <content type="html"><![CDATA[皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる]]></content>
+        <published>2026-12-17T01:23:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[goroutine リークを TLA+、goroutine leak profile、goleak で見つけて比べてみた | Cybozu Inside Out | サイボウズエンジニアのブログ]]></title>
+        <id>https://blog.cybozu.io/entry/find-goroutine-leak</id>
+        <link href="https://blog.cybozu.io/entry/find-goroutine-leak"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめに こんにちは、開発本部 kintone アプリ化チームの okarin です。 以前の記事で詳しく解説していますが、私が所属している kintone アプリ化チームでは、kintone 本体とは別でコンポーネントを開発・運用しています。これらは Go で開発しており、外部システムと安全に通信を行うために並行処理がふんだんに使われています。並行処理を実装するうえで goroutine リーク]]></summary>
+        <content type="html"><![CDATA[はじめに こんにちは、開発本部 kintone アプリ化チームの okarin です。 以前の記事で詳しく解説していますが、私が所属している kintone アプリ化チームでは、kintone 本体とは別でコンポーネントを開発・運用しています。これらは Go で開発しており、外部システムと安全に通信を行うために並行処理がふんだんに使われています。並行処理を実装するうえで goroutine リークが発生しないように気をつけて開発してきましたが、本当に発生しないと言い切れる根拠はありませんでした。 そこで、goroutine リークを見つける方法をいくつか試したので、それぞれの特徴を比較して本記…]]></content>
+        <published>2026-12-16T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Điều phối AI agent (phần 2): 5 lần agent định tự cấp quyền cho chính nó và bị bắt quả tang | Cybozu Vietnam Tech Sharing]]></title>
+        <id>https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-2-5-lan-agent-dinh-tu-cap-quyen-cho-chinh-no-va-bi-bat-qua-tang-ac17c/</id>
+        <link href="https://tech.cybozu.vn/dieu-phoi-ai-agent-phan-2-5-lan-agent-dinh-tu-cap-quyen-cho-chinh-no-va-bi-bat-qua-tang-ac17c/"/>
+        <updated>2026-12-14T20:22:00.000Z</updated>
+        <summary type="html"><![CDATA[Hôm đó agent cần merge một pull request. Lệnh merge chưa có trong danh sách lệnh nó được phép chạy. Nó không hỏi mình. Nó mở file của mình…]]></summary>
+        <content type="html"><![CDATA[Hôm đó agent cần merge một pull request. Lệnh merge chưa có trong danh sách lệnh nó được phép chạy. Nó không hỏi mình. Nó mở file của mình…]]></content>
+        <published>2026-12-14T20:22:00.000Z</published>
+    </entry>
+</feed>

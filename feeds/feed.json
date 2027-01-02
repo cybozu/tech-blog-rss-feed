@@ -1,0 +1,131 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "サイボウズのTech系ブログRSS",
+    "home_page_url": "https://cybozu.github.io/tech-blog-rss-feed/",
+    "feed_url": "https://cybozu.github.io/tech-blog-rss-feed/feeds/feed.json",
+    "description": "サイボウズのTech系ブログの更新をまとめたRSSフィード",
+    "icon": "https://cybozu.github.io/tech-blog-rss-feed/images/icon.png",
+    "items": [
+        {
+            "id": "https://note.com/cy_qa_ext/n/nfa18f48dd17a",
+            "content_html": "こんにちは、サイボウズで「サイボウズ Office」のQAをしているぜにです。11月に開催された「Cybozu Days Japan 2026」に、サイボウズ Officeのブース対応メンバーとして参加してきました。 そこで感じたことや、参加後の変化について振り返ってみたいと思います。続きをみる",
+            "url": "https://note.com/cy_qa_ext/n/nfa18f48dd17a",
+            "title": "Cybozu Daysの製品ブースに初参加！QAとして得た気づきと変化 | サイボウズQA",
+            "summary": "こんにちは、サイボウズで「サイボウズ Office」のQAをしているぜにです。11月に開催された「Cybozu Days Japan 2026」に、サイボウズ Officeのブース対応メンバーとして参加してきました。 そこで感じたことや、参加後の変化について振り返ってみたいと思います。続きをみる",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/f_Enpr4g_r-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-28T02:02:34.000Z",
+            "date_published": "2026-12-28T02:02:34.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "Cybozu Daysの製品ブースに初参加！QAとして得た気づきと変化",
+                "blogTitle": "サイボウズQA",
+                "blogLink": "https://note.com/cy_qa_ext",
+                "blogLinkMd5Hash": "4e4250dff1ccdca72f4ffde7c08b279e",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/f_Enpr4g_r-450.jpeg"
+            }
+        },
+        {
+            "id": "https://note.com/cybozutech/n/n08a519f99036",
+            "content_html": "皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる",
+            "url": "https://note.com/cybozutech/n/n08a519f99036",
+            "title": "今週のCybozuのエンジニアの登壇・イベント情報 2026.12.24号 | さぼてっく通信",
+            "summary": "皆さん、こんにちは！さぼてっくです🌵今週のCybozuのエンジニアの登壇・イベント情報をお届けします！この連載では、Xで共有しているサイボウズのエンジニアの活動を見逃した方にも知ってもらえるよう、週次で情報をまとめています。バックナンバーは、さぼてっく通信（2026.08.27号〜）、Tech Media Platformのマガジン（〜2026.08.20号）でチェックできます！続きをみる",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/PSv0sWSSY8-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-24T05:31:21.000Z",
+            "date_published": "2026-12-24T05:31:21.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "今週のCybozuのエンジニアの登壇・イベント情報 2026.12.24号",
+                "blogTitle": "さぼてっく通信",
+                "blogLink": "https://note.com/cybozutech/m/mb7d0081e1358",
+                "blogLinkMd5Hash": "18f73f213dc06ac791a0afcc68da89b3",
+                "favicon": "https://assets.st-note.com/poc-image/manual/note-common-images/production/svg/production.ico",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/PSv0sWSSY8-450.jpeg"
+            }
+        },
+        {
+            "id": "https://blog.cybozu.io/entry/2026/12/24/090000",
+            "content_html": "こんにちは、QAエンジニアインターン運営チームの早川 (yoCkawa0) です。 先日、サイボウズのサマーインターンシップ2026が全日程終了しました。参加してくださった学生の皆さん、ありがとうございました。 この記事では、サマーインターン2026 QA(品質保証)コースの開催レポートとして各コンテンツの内容や当日の様子、参加者の感想をお届けします。 また、記事の最後には冬インターンシップの開催情報も掲載しています。まだ選考に入っていない学生の皆さんにぜひ知っていただければと思いますので、最後までご覧ください。 今年のインターンについて 当日のコンテンツ紹介 会社説明 品質保証について (メ…",
+            "url": "https://blog.cybozu.io/entry/2026/12/24/090000",
+            "title": "サイボウズ サマーインターン2026 QA(品質保証)コース 開催レポート ＆ 冬インターン開催のお知らせ | Cybozu Inside Out | サイボウズエンジニアのブログ",
+            "summary": "こんにちは、QAエンジニアインターン運営チームの早川 (yoCkawa0) です。 先日、サイボウズのサマーインターンシップ2026が全日程終了しました。参加してくださった学生の皆さん、ありがとうございました。 この記事では、サマーインターン2026 QA(品質保証)コースの開催レポートとして各コンテンツの内容や当日の様子、参加者の感想をお届けします。 また、記事の最後には冬インターンシップの開催",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/Y2E1Dt7mEW-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-24T00:00:00.000Z",
+            "date_published": "2026-12-24T00:00:00.000Z",
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "サイボウズ サマーインターン2026 QA(品質保証)コース 開催レポート ＆ 冬インターン開催のお知らせ",
+                "blogTitle": "Cybozu Inside Out | サイボウズエンジニアのブログ",
+                "blogLink": "https://blog.cybozu.io/",
+                "blogLinkMd5Hash": "334895ad2f27bf31195a54902c472405",
+                "favicon": "https://blog.cybozu.io/icon/favicon",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/Y2E1Dt7mEW-450.jpeg"
+            }
+        },
+        {
+            "id": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612",
+            "content_html": "こんにちは！ サイボウズ株式会社 フロントエンドエンジニアの Saji (@sajikix) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの記事としてまとめ、紹介していきます。 また、ここでは W3C に限らず、TC39 や WHATWG などの標準化団...",
+            "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612",
+            "title": "Web 標準動向 2026年12月版 | サイボウズ フロントエンドのフィード",
+            "summary": "こんにちは！ サイボウズ株式会社 フロントエンドエンジニアの Saji (@sajikix) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/AraiIrBJU5-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-22T03:16:03.000Z",
+            "date_published": "2026-12-22T03:16:03.000Z",
+            "author": {
+                "name": "Saji"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 1,
+                "originalTitle": "Web 標準動向 2026年12月版",
+                "blogTitle": "サイボウズ フロントエンドのフィード",
+                "blogLink": "https://zenn.dev/p/cybozu_frontend",
+                "blogLinkMd5Hash": "20eabaedb6793c491d88126dd31015a9",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/AraiIrBJU5-450.jpeg"
+            }
+        },
+        {
+            "id": "https://zenn.dev/cybozu_psirt/articles/2c071d7d7b8cc4",
+            "content_html": "こんにちは。PSIRTの田口です。 PSIRTでは、各メンバーが気になったセキュリティに関する記事や話題を随時、社内のスレッドに投稿しています。本記事では、2026年12月にスレッド内で共有された記事や話題を紹介します。 はてなブログの外部URLを取得する機能（ブログカードなど）の不備を悪用され、内部のサーバーから読み取られたセッション情報によるなりすましや、検索用データベースからの下書き記事の読み出しなどが起きた事案をまとめた記事です。 SSRFそのものに加えて、内部からなら認証なしで見られるページ、URLに含まれる形で送られていたセッション情報、検索用データベースへの接続制限の不足と...",
+            "url": "https://zenn.dev/cybozu_psirt/articles/2c071d7d7b8cc4",
+            "title": "1Passwordのセキュリティインシデント分析レポートなど: Cybozu PSIRT Monthly（2026年12月号） | サイボウズ PSIRTのフィード",
+            "summary": "こんにちは。PSIRTの田口です。 PSIRTでは、各メンバーが気になったセキュリティに関する記事や話題を随時、社内のスレッドに投稿しています。本記事では、2026年12月にスレッド内で共有された記事や話題を紹介します。 はてなブログの外部URLを取得する機能（ブログカードなど）の不備を悪用され、内部のサーバーから読み取られたセッション情報によるなりすましや、検索用データベースからの下書き記事の読",
+            "image": {
+                "url": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/GZE_PcmyW1-450.jpeg",
+                "type": "jpeg"
+            },
+            "date_modified": "2026-12-21T08:51:26.000Z",
+            "date_published": "2026-12-21T08:51:26.000Z",
+            "author": {
+                "name": "ibuki taguchi"
+            },
+            "tags": [],
+            "_custom": {
+                "hatenaCount": 0,
+                "originalTitle": "1Passwordのセキュリティインシデント分析レポートなど: Cybozu PSIRT Monthly（2026年12月号）",
+                "blogTitle": "サイボウズ PSIRTのフィード",
+                "blogLink": "https://zenn.dev/p/cybozu_psirt",
+                "blogLinkMd5Hash": "7d65c8362dc0f284d6eb51b2222d8e52",
+                "favicon": "https://static.zenn.studio/images/logo-transparent.png",
+                "feedThumbnailUrl": "https://cybozu.github.io/tech-blog-rss-feed/images/feed-thumbnails/GZE_PcmyW1-450.jpeg"
+            }
+        }
+    ]
+}
